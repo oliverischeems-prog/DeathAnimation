@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.deathtime.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ClientLevelMixin", "LivingEntityMixin", "RendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
